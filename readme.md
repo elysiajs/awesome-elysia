@@ -119,6 +119,7 @@ A curated list of awesome things related to <a href='https://github.com/elysiajs
 - [Fulgur](https://github.com/wiizzl/fulgur) - Vite plugin that integrates Elysia routes and Eden Treaty in a single project.
 - [HyperFetch](https://github.com/BetterTyped/hyper-fetch/tree/main/packages/elysia) - Typed client SDK built from the app type without codegen, with caching, retries, request deduplication and React hooks.
 - [kvdock](https://github.com/zisam-glitch/kvdock) - Multi-tier caching and session plugin with single-flight stampede protection.
+- [elysia-nano-pay](https://github.com/dhyabi2/elysia-nano-pay) - Per-route pricing in Nano (XNO) with x402-style 402 responses, checked against your own Nano node.
 - [Plandalf](https://github.com/plandalf/elysia-plandalf) - Adds buy buttons, inline checkouts and deadline timers for a Plandalf account.
 
 ## License
