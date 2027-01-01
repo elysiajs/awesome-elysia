@@ -65,6 +65,7 @@ A curated list of awesome things related to <a href='https://github.com/elysiajs
 - [elysia-boilerplate](https://github.com/truehazker/elysia-boilerplate) - Bun, TypeScript, PostgreSQL, Drizzle ORM, OpenAPI docs, and Docker with modular architecture.
 - [bun-elysia-nextjs-starter](https://github.com/Dave93/bun-elysia-nextjs-starter) - Next.js App Router frontend and Bun API with Better Auth, Drizzle on PostgreSQL, and end-to-end types through Eden.
 - [WebDecoy Playground](https://github.com/WebDecoy/node/tree/4d5ceebdd9e9e0a7981ab705bc7fe82f998d2301/playgrounds/elysia) - Example server with local request rules and monitor mode tests.
+- [aiuth](https://github.com/fountaii/aiuth) - Full-stack sign-in service for AI accounts, with an OAuth 2.0 server, Better Auth, tRPC and MongoDB.
 
 ## Plugins
 
@@ -119,6 +120,7 @@ A curated list of awesome things related to <a href='https://github.com/elysiajs
 - [HyperFetch](https://github.com/BetterTyped/hyper-fetch/tree/main/packages/elysia) - Typed client SDK built from the app type without codegen, with caching, retries, request deduplication and React hooks.
 - [kvdock](https://github.com/zisam-glitch/kvdock) - Multi-tier caching and session plugin with single-flight stampede protection.
 - [elysia-nano-pay](https://github.com/dhyabi2/elysia-nano-pay) - Per-route pricing in Nano (XNO) with x402-style 402 responses, checked against your own Nano node.
+- [Plandalf](https://github.com/plandalf/elysia-plandalf) - Adds buy buttons, inline checkouts and deadline timers for a Plandalf account.
 
 ## License
 
